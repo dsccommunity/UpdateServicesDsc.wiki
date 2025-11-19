@@ -4,4 +4,5 @@
 
 - [UpdateServicesApprovalRule](UpdateServicesApprovalRule)
 - [UpdateServicesCleanup](UpdateServicesCleanup)
+- [UpdateServicesComputerTargetGroup](UpdateServicesComputerTargetGroup)
 - [UpdateServicesServer](UpdateServicesServer)
