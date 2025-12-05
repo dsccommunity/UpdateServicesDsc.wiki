@@ -1,6 +1,6 @@
 # Welcome to the UpdateServicesDsc wiki
 
-<sup>*UpdateServicesDsc v1.3.0-preview0012*</sup>
+<sup>*UpdateServicesDsc v1.3.0*</sup>
 
 Here you will find all the information you need to make use of the UpdateServicesDsc
 DSC resources, including details of the resources that are available, current
